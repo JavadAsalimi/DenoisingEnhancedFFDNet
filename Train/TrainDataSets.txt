@@ -1,0 +1,2 @@
+BSD400: https://github.com/cszn/DnCNN/tree/master/TrainingCodes/DnCNN_TrainingCodes_v1.0/data/Train400
+Waterloo Exploration Database: https://ivc.uwaterloo.ca/database/WaterlooExploration/
